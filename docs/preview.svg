@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" width="640" height="300" role="img">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFF7FB"/>
+      <stop offset="1" stop-color="#F2F9FF"/>
+    </linearGradient>
+    <linearGradient id="side" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFCFE4"/>
+      <stop offset="1" stop-color="#FFC4DE"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="640" height="300" fill="url(#bg)"/>
+
+  <!-- blossom-pink sidebar -->
+  <rect x="0" y="0" width="164" height="300" fill="url(#side)"/>
+  <circle cx="28" cy="32" r="9" fill="#E05C90"/>
+  <rect x="44" y="26" width="56" height="10" rx="5" fill="#D96E9B"/>
+  <rect x="44" y="41" width="32" height="5" rx="2.5" fill="#F0A7C5"/>
+
+  <rect x="20" y="70" width="124" height="28" rx="11" fill="#FFFFFF" opacity="0.82"/>
+  <rect x="34" y="81" width="64" height="7" rx="3.5" fill="#D96E9B"/>
+
+  <g>
+    <circle cx="29" cy="118" r="4.5" fill="#F2A9C6"/>
+    <rect x="42" y="114" width="46" height="8" rx="4" fill="#F2A9C6"/>
+    <circle cx="29" cy="140" r="4.5" fill="#F2A9C6"/>
+    <rect x="42" y="136" width="58" height="8" rx="4" fill="#F2A9C6"/>
+    <circle cx="29" cy="162" r="4.5" fill="#F2A9C6"/>
+    <rect x="42" y="158" width="38" height="8" rx="4" fill="#F2A9C6"/>
+  </g>
+
+  <rect x="20" y="190" width="36" height="7" rx="3.5" fill="#EFA2C1"/>
+  <rect x="20" y="208" width="124" height="18" rx="8" fill="#FFFFFF"/>
+  <rect x="30" y="214" width="78" height="7" rx="3.5" fill="#C993AB"/>
+  <rect x="20" y="232" width="104" height="7" rx="3.5" fill="#E7A5C2"/>
+  <rect x="20" y="248" width="112" height="7" rx="3.5" fill="#E7A5C2"/>
+  <rect x="20" y="264" width="88" height="7" rx="3.5" fill="#E7A5C2"/>
+
+  <!-- clean white conversation panel -->
+  <rect x="164" y="0" width="476" height="300" fill="#FFFFFF"/>
+  <rect x="164" y="0" width="476" height="62" fill="#FFF7FB"/>
+  <line x1="164" y1="62" x2="640" y2="62" stroke="#F6E6EE" stroke-width="1.5"/>
+
+  <rect x="188" y="26" width="132" height="10" rx="5" fill="#E5C9D6"/>
+  <rect x="344" y="28" width="48" height="7" rx="3.5" fill="#F1E2EA"/>
+  <rect x="402" y="28" width="44" height="7" rx="3.5" fill="#F1E2EA"/>
+
+  <rect x="188" y="76" width="36" height="8" rx="4" fill="#E05C90"/>
+  <rect x="236" y="76" width="32" height="8" rx="4" fill="#EFDDE6"/>
+  <rect x="280" y="76" width="28" height="8" rx="4" fill="#EFDDE6"/>
+
+  <!-- assistant lines -->
+  <rect x="188" y="110" width="196" height="9" rx="4.5" fill="#EFDDE6"/>
+  <rect x="188" y="128" width="156" height="9" rx="4.5" fill="#F5E7EF"/>
+  <rect x="188" y="146" width="176" height="9" rx="4.5" fill="#F5E7EF"/>
+  <rect x="188" y="164" width="128" height="9" rx="4.5" fill="#F5E7EF"/>
+
+  <!-- sky-blue user bubble -->
+  <rect x="452" y="104" width="164" height="52" rx="15" fill="#DFEEFA"/>
+  <rect x="468" y="118" width="112" height="8" rx="4" fill="#A9C7DF"/>
+  <rect x="468" y="134" width="78" height="8" rx="4" fill="#BCD5E8"/>
+
+  <!-- composer card -->
+  <rect x="188" y="196" width="428" height="48" rx="21" fill="#FFFFFF" stroke="#F2CBDD" stroke-width="1.5"/>
+  <rect x="212" y="216" width="168" height="9" rx="4.5" fill="#EBD3DF"/>
+  <circle cx="584" cy="220" r="13" fill="#E05C90"/>
+  <path d="M578 220h11M585 215l5 5-5 5" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- two small pastel accents -->
+  <path d="M134 276c-4-3.6-7.6-5.4-6-8.2 1.4-2.2 4.8-1.4 6 .6 1.2-2 4.6-2.8 6-.6 1.6 2.8-2 4.6-6 8.2Z" fill="#F7A8C9" opacity="0.85"/>
+  <path d="M612 270c-3-2.4-5-4-3.4-6 1.2-1.6 3.4-1 4.2.6.8-1.6 3-2.2 4.2-.6 1.6 2-1.4 3.6-5 6Z" fill="#9FD3EE" opacity="0.9"/>
+</svg>

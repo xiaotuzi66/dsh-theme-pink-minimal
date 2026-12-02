@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Pink minimal theme",
+    "description": "A blossom pink sidebar beside a clean white conversation panel. Colors only, no layout changes; works in light and dark, and turning the plugin off restores the built-in palette.",
+    "detail": "docs/DETAIL.md"
+  }
+}
